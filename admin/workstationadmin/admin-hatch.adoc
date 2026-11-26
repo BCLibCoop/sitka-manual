@@ -58,16 +58,16 @@ Verify that you are running the correct version of the Hatch Chrome Extension (0
 +
 image::images/intro/browser1.png[]
 +
-. Click *More Tools*.
-. Click *Extensions*.
+. Select *Extensions*.
+. Select *Manage extensions*.
 . Scroll down to Hatch Native Messenger.
 . Verify that it is version 0.4.0 and Enabled.
 . When the Hatch Extension is installed and enabled, a small yellow icon should appear in the top-right corner of the browser:
 
 .Hatch Extension Console Messages:
 . In Chrome, click *Menu*.
-. Select *More Tools*.
 . Select *Extensions*.
+. Select *Manage extensions*.
 . Enable Developer Mode.
 . Choose Hatch Native Messenger.
 . Click on the link that says "background" page. (This will open a new window.)
